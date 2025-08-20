@@ -12,13 +12,7 @@ Projeto acadêmico desenvolvido em Java para simulação de uma loja virtual de 
 - [x] Validação de saldo do cliente
 - [x] Atualização do carrinho em tempo real
 - [x] Exibição do saldo atualizado
-
-### 🎯 Opcionais
-- [ ] Adicionar fundos à conta
-- [ ] Filtros por categoria/preço
-- [ ] Sistema de avaliação
-- [ ] Persistência em arquivo
-
+      
 ---
 
 ## 🛠️ Tecnologias Utilizadas
@@ -74,4 +68,5 @@ Interface gráfica com:
 javac *.java
 
 # Executar a aplicação
+
 java LojaVirtualGames
